@@ -9,7 +9,7 @@ East China Normal University · Beihang University · Shanghai Jiao Tong Univers
 
 This repository hosts the official implementation and dataset of the ACL 2025 paper:
 
-> **Mis-prompt: Benchmarking Large Language Models for Proactive Error Handling**
+> [**Mis-prompt: Benchmarking Large Language Models for Proactive Error Handling**](https://aclanthology.org/2025.acl-long.833/#)
 > Proceedings of ACL 2025 (Long Papers) 
 
 Large language models (LLMs) have demonstrated significant advancements in error handling. Current error-handling works are performed in a passive manner, with explicit error-handling instructions. However, in real-world scenarios, explicit error-handling instructions are usually unavailable. In this paper, our work identifies this challenge as how to conduct proactive error handling without explicit error handling instructions. To promote further research, this work introduces a new benchmark, termed Mis-prompt, consisting of four evaluation tasks, an error category taxonomy, and a new evaluation dataset. Furthermore, this work analyzes current LLMs’ performance on the benchmark, and the experimental results reveal that current LLMs show poor performance on proactive error handling, and SFT on error handling instances improves LLMs’ proactive error handling capabilities.
@@ -146,5 +146,4 @@ If you find this work useful, please cite:
 
 If you have any questions regarding the dataset, please contact:
 
-- **Jiayi Zeng**  
-  Email: [51265901055@stu.ecnu.edu.cn](mailto:51265901055@stu.ecnu.edu.cn)
+- **Jiayi Zeng**  Email: [51265901055@stu.ecnu.edu.cn](mailto:51265901055@stu.ecnu.edu.cn)
